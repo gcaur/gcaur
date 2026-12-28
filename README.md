@@ -18,7 +18,7 @@ I work on future space observatories: observing strategies, mission architecture
 
 | Project | What it does | Try it |
 |---|---|---|
-| [**CCP-Assure**](https://github.com/gcaur/ccp-assure-demo) | Explores cyber-attack paths through an illustrative satellite at design time, and shows which controls would break them | [Live demo](https://gcaur.github.io/ccp-assure-demo/) |
+| [**CCP-Assure**](https://github.com/gcaur/ccp-assure-demo) | Explores cyber-attack paths through an illustrative satellite at design time, and shows which controls would break them. Built with my SpaceTech master's team at TU Graz | [Live demo](https://gcaur.github.io/ccp-assure-demo/) |
 | [**Face Shield**](https://github.com/gcaur/face-shield) | Covers faces and strips metadata from photos in your browser. Nothing is uploaded | [Live tool](https://gcaur.github.io/face-shield/) |
 | [**Orbital-Guard**](https://github.com/gcaur/Orbital-Guard) | Python pipeline that fetches orbital data for Indian satellites, computes their current positions with SGP4 and matches them to an ISRO mission catalogue | |
 
